@@ -16,7 +16,22 @@ A simple, local media studio for macOS to download YouTube videos (MP4), audio (
 > - Once ready, it starts the app and opens **`http://localhost:5173`** in your browser.
 > - Keep the Terminal window open while using the app. Press **`Ctrl + C`** to stop it.
 
-*(If macOS says "cannot be opened because it is from an unidentified developer", right-click **`Editors Nanban.command`** → click **Open** → click **Open**, or run `chmod +x "Editors Nanban.command" start.sh setup.sh && ./start.sh` in Terminal.)*
+*(If you downloaded the ZIP from GitHub and macOS shows **"Editors Nanban.command Not Opened"**:)*
+1. Click **Done** (do **not** click Move to Bin).
+2. Open **System Settings → Privacy & Security**, scroll down to the Security section, and click **Open Anyway** next to `"Editors Nanban.command"`.
+
+Or run via Terminal (`git clone` avoids browser warnings completely):
+```bash
+git clone https://github.com/veera-crt/Editors-Nanban.git
+cd Editors-Nanban/macos
+./start.sh
+```
+*(Or from an extracted ZIP in Downloads:)*
+```bash
+cd ~/Downloads/Editors-Nanban-main/macos
+chmod +x "Editors Nanban.command" setup.sh start.sh
+./start.sh
+```
 
 ---
 

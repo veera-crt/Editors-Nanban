@@ -6,14 +6,46 @@ A fast, clean, local media studio to fetch, trim, and export YouTube videos (MP4
 
 ---
 
-## 1-Step Start (Choose Your Device)
-
-| Device | Folder | How to Start | Guide |
-| :--- | :--- | :--- | :--- |
-| **macOS** | [`macos/`](./macos) | Double-click **`Editors Nanban.command`** *(or run `./start.sh`)* | **[macos/README.md](./macos/README.md)** |
-| **Windows 10/11** | [`windows/`](./windows) | Double-click **`Editors Nanban.bat`** *(or `start.bat`)* | **[windows/README.md](./windows/README.md)** |
+## Quick Start (Recommended — via Terminal / Command Prompt)
 
 First run installs everything automatically and opens **`http://localhost:5173`** in your browser.
+
+### macOS
+```bash
+git clone https://github.com/veera-crt/Editors-Nanban.git
+cd Editors-Nanban/macos
+./start.sh
+```
+*(Or double-click **`macos/Editors Nanban.command`** in Finder.)*
+
+### Windows 10 / 11
+```bat
+git clone https://github.com/veera-crt/Editors-Nanban.git
+cd Editors-Nanban\windows
+"Editors Nanban.bat"
+```
+*(Or double-click **`windows\Editors Nanban.bat`** in File Explorer.)*
+
+---
+
+## Downloaded the GitHub ZIP Instead?
+
+| Device | Folder | Guide |
+| :--- | :--- | :--- |
+| **macOS** | [`macos/`](./macos) | **[macos/README.md](./macos/README.md)** |
+| **Windows 10/11** | [`windows/`](./windows) | **[windows/README.md](./windows/README.md)** |
+
+### If macOS shows `"Editors Nanban.command" Not Opened`
+When downloading a ZIP from a browser, macOS blocks unverified scripts until you approve them once:
+1. Click **Done** *(do **not** click Move to Bin)*.
+2. Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to `"Editors Nanban.command"`.
+
+Or run directly in Terminal from your Downloads folder:
+```bash
+cd ~/Downloads/Editors-Nanban-main/macos
+chmod +x "Editors Nanban.command" setup.sh start.sh
+./start.sh
+```
 
 ---
 
