@@ -47,6 +47,17 @@ chmod +x "Editors Nanban.command" setup.sh start.sh
 ./start.sh
 ```
 
+### If Windows shows `"Windows protected your PC"`
+When downloading a ZIP from a browser, Microsoft Defender SmartScreen may flag `.bat` scripts until you approve them once:
+1. Click **More info** on the popup.
+2. Click **Run anyway**.
+
+Or run directly in Command Prompt (`cmd`) from your Downloads folder:
+```bat
+cd %USERPROFILE%\Downloads\Editors-Nanban-main\windows
+"Editors Nanban.bat"
+```
+
 ---
 
 ## Key Features

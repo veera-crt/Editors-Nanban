@@ -16,7 +16,21 @@ A simple, local media studio for Windows 10 & 11 to download YouTube videos (MP4
 > - It refreshes your `PATH` automatically, creates the Python virtual environment, installs all packages, starts both servers, and opens **`http://localhost:5173`** in your browser.
 > - Keep the main window open while using the app. Press **any key** in that window when you want to stop everything cleanly.
 
-*(Note: If Python or Node.js was just installed for the first time, close the window and double-click `start.bat` once more so Windows refreshes your `PATH`.)*
+*(If you downloaded the ZIP from GitHub and Windows shows **"Windows protected your PC"**:)*
+1. Click **More info** on the SmartScreen popup.
+2. Click **Run anyway**.
+
+Or run via Command Prompt (`git clone` avoids browser warnings completely):
+```bat
+git clone https://github.com/veera-crt/Editors-Nanban.git
+cd Editors-Nanban\windows
+"Editors Nanban.bat"
+```
+*(Or from an extracted ZIP in Downloads:)*
+```bat
+cd %USERPROFILE%\Downloads\Editors-Nanban-main\windows
+"Editors Nanban.bat"
+```
 
 ---
 
